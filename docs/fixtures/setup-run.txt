@@ -1,0 +1,16 @@
+
+=== CEK SETUP Q LOUNGE BOT ===
+
+  [OK]   Python 3.14.9
+  [OK]   config.json ada
+  [OK]   config.json terbaca
+  [OK]   4 akun terdaftar di config
+  [OK]   manday: abdul***@***mail.com
+  [OK]   hazukpervi: hazu***@***mail.com
+  [OK]   kiboyy72: devi***@***mail.com
+  [OK]   sonaanikar: tira***@***mail.com
+  [OK]   server Q Lounge bisa dihubungi
+
+  Setup terlihat benar. Lanjut jalankan bot:
+    Windows : JALANKAN.bat
+    Manual  : python -m src.main --status   (lihat saldo)

@@ -1,0 +1,26 @@
+[manday] nicknamekamu <emailkamu@gmail.com>
+  wallet 0xfaa8...278f
+  MQP total 745.00000 | available 245.00000 | locked 500.00000
+  level 1 STARTER | XP 427 -> 99 (LEARNER)
+  check-in today DONE | streak 1d | month 1/31
+[hazukpervi] hazukpervi <emailkamu@gmail.com>
+  wallet 0x32eb...44dc
+  MQP total 445.00000 | available 245.00000 | locked 200.00000
+  level 1 STARTER | XP 397 -> 99 (LEARNER)
+  check-in today DONE | streak 1d | month 1/31
+[kiboyy72] kiboyy72 <emailkamu@gmail.com>
+  wallet 0x1c11...22f7
+  MQP total 445.00000 | available 245.00000 | locked 200.00000
+  level 1 STARTER | XP 397 -> 99 (LEARNER)
+  check-in today DONE | streak 1d | month 1/31
+[sonaanikar] sonaanikar <emailkamu@gmail.com>
+  wallet 0x083e...2932
+  MQP total 445.00000 | available 245.00000 | locked 200.00000
+  level 1 STARTER | XP 397 -> 99 (LEARNER)
+  check-in today DONE | streak 1d | month 1/31
+
+SUMMARY 2026-12-02 08:41 UTC — 4 akun, +0 MQP
+  manday       745.00000 MQP (avail 245.00000, lock 500.00000)
+  hazukpervi   445.00000 MQP (avail 245.00000, lock 200.00000)
+  kiboyy72     445.00000 MQP (avail 245.00000, lock 200.00000)
+  sonaanikar   445.00000 MQP (avail 245.00000, lock 200.00000)

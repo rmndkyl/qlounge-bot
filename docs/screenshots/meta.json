@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-02 08:48 UTC",
+  "accounts": 4,
+  "total_mqp": 2080,
+  "available": 980,
+  "locked": 1100,
+  "per_account": [
+    {
+      "label": "manday",
+      "nick": "layerairdrop",
+      "mqp": "745",
+      "avail": "245",
+      "locked": "500",
+      "level": "STARTER",
+      "xp": "427",
+      "checkin": "DONE",
+      "streak": "1"
+    },
+    {
+      "label": "hazukpervi",
+      "nick": "hazukpervi",
+      "mqp": "445",
+      "avail": "245",
+      "locked": "200",
+      "level": "STARTER",
+      "xp": "397",
+      "checkin": "DONE",
+      "streak": "1"
+    },
+    {
+      "label": "kiboyy72",
+      "nick": "kiboyy72",
+      "mqp": "445",
+      "avail": "245",
+      "locked": "200",
+      "level": "STARTER",
+      "xp": "397",
+      "checkin": "DONE",
+      "streak": "1"
+    },
+    {
+      "label": "sonaanikar",
+      "nick": "sonaanikar",
+      "mqp": "445",
+      "avail": "245",
+      "locked": "200",
+      "level": "STARTER",
+      "xp": "397",
+      "checkin": "DONE",
+      "streak": "1"
+    }
+  ],
+  "files": [
+    "status.png",
+    "setup.png",
+    "reward.png"
+  ]
+}
